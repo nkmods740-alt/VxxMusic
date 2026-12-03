@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Mint Primary -->
+    <color name="vxx_primary">#49FF89</color>
+    <color name="vxx_primary_dark">#00C853</color>
+    <color name="vxx_primary_container_light">#D6FFE5</color>
+    <color name="vxx_primary_container_dark">#1A3D29</color>
+    <color name="vxx_on_primary">#062E14</color>
+    <color name="vxx_on_primary_container_light">#053B1B</color>
+    <color name="vxx_on_primary_container_dark">#9DFFBE</color>
+
+    <!-- Light Surfaces -->
+    <color name="vxx_bg_light">#FFFFFF</color>
+    <color name="vxx_surface_light">#FFFFFF</color>
+    <color name="vxx_surface_variant_light">#F3F7F4</color>
+    <color name="vxx_outline_light">#DFE7E2</color>
+    <color name="vxx_text_primary_light">#111814</color>
+    <color name="vxx_text_secondary_light">#55635B</color>
+
+    <!-- Dark Surfaces (#252525 as requested) -->
+    <color name="vxx_bg_dark">#252525</color>
+    <color name="vxx_surface_dark">#2E2E2E</color>
+    <color name="vxx_surface_variant_dark">#363636</color>
+    <color name="vxx_outline_dark">#424A45</color>
+    <color name="vxx_text_primary_dark">#FFFFFF</color>
+    <color name="vxx_text_secondary_dark">#B4C0B9</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="vxx_success">#18C964</color>
+    <color name="vxx_warning">#F5A524</color>
+    <color name="vxx_error">#F31260</color>
+    <color name="vxx_info">#0070F3</color>
+    <color name="vxx_splash_bg">#161B18</color>
+
+    <!-- Theme-resolved aliases (overridden in values-night) -->
+    <color name="vxx_background">@color/vxx_bg_light</color>
+    <color name="vxx_surface">@color/vxx_surface_light</color>
+    <color name="vxx_surface_variant">@color/vxx_surface_variant_light</color>
+    <color name="vxx_outline">@color/vxx_outline_light</color>
+    <color name="vxx_text_primary">@color/vxx_text_primary_light</color>
+    <color name="vxx_text_secondary">@color/vxx_text_secondary_light</color>
+    <color name="vxx_primary_container">@color/vxx_primary_container_light</color>
+    <color name="vxx_on_primary_container">@color/vxx_on_primary_container_light</color>
+    <color name="vxx_accent_text">#009444</color>
+</resources>

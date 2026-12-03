@@ -1,0 +1,6 @@
+{
+  "name": "Vxx Share",
+  "description": "Fast, secure online and offline file transfer and file manager crafted with passion by NawabKingMods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

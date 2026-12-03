@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vxx_background">@color/vxx_bg_dark</color>
+    <color name="vxx_surface">@color/vxx_surface_dark</color>
+    <color name="vxx_surface_variant">@color/vxx_surface_variant_dark</color>
+    <color name="vxx_outline">@color/vxx_outline_dark</color>
+    <color name="vxx_text_primary">@color/vxx_text_primary_dark</color>
+    <color name="vxx_text_secondary">@color/vxx_text_secondary_dark</color>
+    <color name="vxx_primary_container">@color/vxx_primary_container_dark</color>
+    <color name="vxx_on_primary_container">@color/vxx_on_primary_container_dark</color>
+    <color name="vxx_accent_text">@color/vxx_primary</color>
+</resources>

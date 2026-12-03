@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Vxx Share</string>
+    <string name="developer_credit">Crafted with passion by NawabKingMods</string>
+    <string name="developer_name">NawabKingMods</string>
+    <string name="app_tagline">Fast, Encrypted File Transfer</string>
+    <string name="app_description">A modern, fast encrypted file transfer application.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transfer">Share</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Dashboard -->
+    <string name="dashboard_badge">ENCRYPTED LOCAL TRANSFER</string>
+    <string name="dashboard_title">Vxx Share Hub</string>
+    <string name="dashboard_quick_actions">Quick Transfer</string>
+    <string name="dashboard_offline_sub">Wi-Fi Direct • QR • Bluetooth</string>
+    <string name="dashboard_sections_title">Workspace</string>
+    <string name="section_file_manager">File Manager</string>
+    <string name="section_transfer_history">Transfer History</string>
+    <string name="section_settings">Settings</string>
+    <string name="saf_warning_title">Some granted folders are no longer accessible. Tap to re-grant access.</string>
+    <string name="saf_warning_action">Re-grant</string>
+
+    <!-- Home File Manager -->
+    <string name="home_title">File Manager</string>
+    <string name="search_files_hint">Search files, extensions, folders…</string>
+    <string name="storage_overview">Internal Storage</string>
+    <string name="grant_folder_access">Storage / SAF</string>
+    <string name="grant_all_files_access">Allow All Files</string>
+    <string name="pick_media">Pick Media</string>
+    <string name="pick_files">Pick Any File</string>
+    <string name="empty_files_title">No files in this view</string>
+    <string name="empty_files_subtitle">Enable All Files Access in Settings or select a folder via Storage Access Framework to browse and share files.</string>
+    <string name="sort_name_asc">Name (A → Z)</string>
+    <string name="sort_name_desc">Name (Z → A)</string>
+    <string name="sort_size_desc">Size (Largest first)</string>
+    <string name="sort_size_asc">Size (Smallest first)</string>
+    <string name="sort_date_desc">Date (Newest first)</string>
+    <string name="sort_date_asc">Date (Oldest first)</string>
+
+    <!-- Offline Share -->
+    <string name="transfer_title">Offline Share</string>
+    <string name="mode_offline">Offline Share</string>
+    <string name="btn_send_files">Send Files</string>
+    <string name="btn_receive_files">Receive Files</string>
+    <string name="btn_select_files">Select Files</string>
+    <string name="btn_select_folder">Select Folder</string>
+    <string name="btn_start_session">Create Transfer Session</string>
+    <string name="btn_stop_session">Stop Session</string>
+    <string name="btn_scan_qr">Scan QR Code</string>
+    <string name="btn_discover_peers">Discover Nearby</string>
+    <string name="nearby_peers_empty">No nearby Vxx Share devices found yet. Enable Wi-Fi Direct or Bluetooth on both phones, or scan the sender QR code.</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Transfer History -->
+    <string name="history_title">Transfer History</string>
+    <string name="clear_history">Clear All</string>
+    <string name="history_empty_title">No Transfers Yet</string>
+    <string name="history_empty_subtitle">Sent and received files will appear here with verification status.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="theme_title">App Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="accent_color_title">Accent Color</string>
+    <string name="accent_color_label">Vxx Mint (#49FF89)</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_manage">Manage Notifications</string>
+    <string name="storage_access_title">Storage Access Status</string>
+    <string name="download_location_title">Download Location</string>
+    <string name="change_download_folder">Change Download Folder</string>
+    <string name="about_title">About App</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_body">Vxx Share processes your files locally on your device. Device-to-device transfers occur over encrypted AES-256-GCM sessions with SHA-256 integrity checks.\n\nOnly permitted shared storage or SAF folders you authorize are accessible, excluding protected Android app directories. Received APK files are never executed automatically.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_transfer_name">File Transfers</string>
+    <string name="notif_channel_transfer_desc">Real-time progress and completion status for file transfers</string>
+
+    <!-- First-Time Welcome & Permission Setup -->
+    <string name="welcome_badge">First-Time Setup</string>
+    <string name="welcome_title">Welcome to Vxx Share</string>
+    <string name="welcome_subtitle">Grant each required permission step-by-step to enable shared file browsing, QR scanning, and encrypted transfers.</string>
+    <string name="welcome_btn_allow">Allow Permission</string>
+    <string name="welcome_btn_retry">Try Again</string>
+    <string name="welcome_btn_granted">Permission Granted</string>
+    <string name="welcome_btn_open_settings">Open Settings</string>
+    <string name="welcome_btn_saf_fallback">Use SAF Folder (Fallback)</string>
+    <string name="welcome_btn_pick_media">Pick Media (Optional)</string>
+    <string name="welcome_btn_previous">Previous</string>
+    <string name="welcome_btn_next">Next</string>
+    <string name="welcome_btn_continue">Continue to Vxx Share</string>
+    <string name="welcome_status_granted">Granted</string>
+    <string name="welcome_status_pending">Required</string>
+    <string name="welcome_status_denied">Denied — Required</string>
+    <string name="welcome_denied_hint">This permission is required for this feature. Tap Try Again to grant it in Android Settings or select a fallback option.</string>
+    <string name="welcome_checklist_title">All Required Permissions Status</string>
+
+    <string name="perm_step_1_title">All Files Access</string>
+    <string name="perm_step_1_cat">STEP 1 OF 7 • SHARED STORAGE</string>
+    <string name="perm_step_1_desc">Opens Android All Files Access settings so Vxx Share can browse, search, select, send, and manage permitted files in shared storage (or use SAF folder access as fallback).</string>
+
+    <string name="perm_step_2_title">Storage Permission</string>
+    <string name="perm_step_2_cat">STEP 2 OF 7 • STORAGE &amp; MEDIA</string>
+    <string name="perm_step_2_desc">Verifies OS-level storage readiness for reading, saving, and importing files via All Files Access, legacy storage permission, or SAF.</string>
+
+    <string name="perm_step_3_title">Camera Permission</string>
+    <string name="perm_step_3_cat">STEP 3 OF 7 • QR SCANNING</string>
+    <string name="perm_step_3_desc">Used solely to scan Zapya-style Vxx Share QR codes for instant encrypted device connections.</string>
+
+    <string name="perm_step_4_title">Internet Access</string>
+    <string name="perm_step_4_cat">STEP 4 OF 7 • NETWORK ACCESS</string>
+    <string name="perm_step_4_desc">Verifies standard network connectivity permissions required for Vxx Share app services.</string>
+
+    <string name="perm_step_5_title">Bluetooth Permissions</string>
+    <string name="perm_step_5_cat">STEP 5 OF 7 • DEVICE CONNECTION</string>
+    <string name="perm_step_5_desc">Enables offline Bluetooth device discovery and peer-to-peer file transfers without internet.</string>
+
+    <string name="perm_step_6_title">Nearby Wi-Fi Devices</string>
+    <string name="perm_step_6_cat">STEP 6 OF 7 • OFFLINE TRANSFER</string>
+    <string name="perm_step_6_desc">Allows high-speed offline Wi-Fi Direct and local Wi-Fi peer discovery to exchange files between nearby devices.</string>
+
+    <string name="perm_step_7_title">Notifications Permission</string>
+    <string name="perm_step_7_cat">STEP 7 OF 7 • TRANSFER ALERTS</string>
+    <string name="perm_step_7_desc">Displays live transfer speed, foreground progress bars, and file completion alerts while sending or receiving.</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VxxShare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vxx_primary</item>
+        <item name="colorOnPrimary">@color/vxx_on_primary</item>
+        <item name="colorPrimaryContainer">@color/vxx_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/vxx_on_primary_container</item>
+        <item name="colorSecondary">@color/vxx_primary_dark</item>
+        <item name="colorOnSecondary">@color/vxx_on_primary</item>
+        <item name="android:colorBackground">@color/vxx_background</item>
+        <item name="colorSurface">@color/vxx_surface</item>
+        <item name="colorSurfaceVariant">@color/vxx_surface_variant</item>
+        <item name="colorOnSurface">@color/vxx_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/vxx_text_secondary</item>
+        <item name="colorOutline">@color/vxx_outline</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <style name="Theme.VxxShare.Splash" parent="Theme.VxxShare">
+        <item name="android:windowBackground">@color/vxx_splash_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="TextAppearance.Vxx.Display" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/vxx_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Vxx.Mono" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textColor">@color/vxx_text_secondary</item>
+    </style>
+
+    <style name="Vxx.BottomNav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/vxx_primary_container</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VxxShare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vxx_primary</item>
+        <item name="colorOnPrimary">@color/vxx_on_primary</item>
+        <item name="colorPrimaryContainer">@color/vxx_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/vxx_on_primary_container</item>
+        <item name="colorSecondary">@color/vxx_primary</item>
+        <item name="colorOnSecondary">@color/vxx_on_primary</item>
+        <item name="android:colorBackground">@color/vxx_bg_dark</item>
+        <item name="colorSurface">@color/vxx_surface_dark</item>
+        <item name="colorSurfaceVariant">@color/vxx_surface_variant_dark</item>
+        <item name="colorOnSurface">@color/vxx_text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/vxx_text_secondary_dark</item>
+        <item name="colorOutline">@color/vxx_outline_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+</resources>
