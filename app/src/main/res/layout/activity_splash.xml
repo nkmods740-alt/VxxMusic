@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splash_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vxx_bg"
+    android:clickable="true"
+    android:focusable="true">
+
+    <com.example.ui.views.MatrixRainView
+        android:id="@+id/splash_matrix"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <ImageView
+            android:id="@+id/splash_logo"
+            android:layout_width="124dp"
+            android:layout_height="124dp"
+            android:contentDescription="@string/app_name"
+            android:src="@drawable/vxxlock_icon_fg_1798028628713" />
+
+        <TextView
+            android:id="@+id/splash_app_name"
+            style="@style/VxxHeadingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:letterSpacing="0.12"
+            android:text="@string/app_name"
+            android:textColor="@color/vxx_accent_ink"
+            android:textSize="36sp" />
+
+        <TextView
+            android:id="@+id/splash_version"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="KERNEL v1.0.0 // APP LOCKER"
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_terminal_box"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/splash_boot_log"
+                style="@style/VxxTerminalText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:minLines="4"
+                android:textColor="@color/vxx_accent_ink"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/splash_credit"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:letterSpacing="0.08"
+            android:text="@string/splash_credit"
+            android:textColor="@color/vxx_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/splash_skip_hint"
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="10.5sp" />
+
+    </LinearLayout>
+</FrameLayout>

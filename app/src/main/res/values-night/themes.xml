@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.VxxLock" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vxx_accent</item>
+        <item name="colorPrimaryVariant">@color/vxx_accent</item>
+        <item name="colorOnPrimary">@color/vxx_accent_on</item>
+        <item name="colorSecondary">@color/vxx_accent</item>
+        <item name="colorOnSecondary">@color/vxx_accent_on</item>
+        <item name="android:windowBackground">@color/vxx_bg</item>
+        <item name="android:colorBackground">@color/vxx_bg</item>
+        <item name="colorSurface">@color/vxx_surface</item>
+        <item name="colorOnSurface">@color/vxx_text_primary</item>
+        <item name="android:textColorPrimary">@color/vxx_text_primary</item>
+        <item name="android:textColorSecondary">@color/vxx_text_secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+    </style>
+
+    <style name="Theme.VxxLock.Splash" parent="Theme.VxxLock">
+        <item name="android:windowBackground">@color/vxx_bg</item>
+    </style>
+
+    <style name="Theme.VxxLock.LockScreen" parent="Theme.VxxLock">
+        <item name="android:windowBackground">@color/vxx_bg</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <style name="Theme.VxxLock.DialogScreen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.78</item>
+    </style>
+</resources>

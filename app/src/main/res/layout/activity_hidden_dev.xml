@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hidden_dev_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vxx_bg">
+
+    <com.example.ui.views.MatrixRainView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="14dp">
+
+            <ImageButton
+                android:id="@+id/btn_dev_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:src="@drawable/ic_back_arrow" />
+
+            <TextView
+                style="@style/VxxHeadingText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="RECOVERY CONSOLE"
+                android:textColor="@color/vxx_accent_ink"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <!-- Auth Gate Section -->
+                <LinearLayout
+                    android:id="@+id/dev_auth_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_terminal_box"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        style="@style/VxxHeadingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="> AUTHORIZATION REQUIRED"
+                        android:textColor="@color/vxx_accent_ink"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Enter the developer recovery key to unlock secure PIN reset controls. Existing PINs are never revealed."
+                        android:textColor="@color/vxx_text_secondary"
+                        android:textSize="12sp" />
+
+                    <EditText
+                        android:id="@+id/input_recovery_key"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/bg_cyber_card"
+                        android:hint="Enter recovery key"
+                        android:importantForAutofill="no"
+                        android:inputType="textPassword"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="14dp"
+                        android:singleLine="true"
+                        android:textColor="@color/vxx_text_primary"
+                        android:textColorHint="@color/vxx_text_secondary"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/dev_auth_error"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/vxx_danger"
+                        android:textSize="11.5sp" />
+
+                    <TextView
+                        android:id="@+id/btn_verify_recovery"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/bg_neon_button"
+                        android:gravity="center"
+                        android:text="AUTHENTICATE KEY"
+                        android:textColor="@color/vxx_accent_on"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Unlocked Recovery Actions -->
+                <LinearLayout
+                    android:id="@+id/dev_actions_section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_terminal_box"
+                    android:orientation="vertical"
+                    android:padding="18dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        style="@style/VxxHeadingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="> ACCESS GRANTED"
+                        android:textColor="@color/vxx_accent_ink"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/dev_fingerprint_text"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:text="KEY ID: VERIFIED"
+                        android:textColor="@color/vxx_text_secondary"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:id="@+id/btn_dev_disable_pin"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:background="@drawable/bg_danger_button"
+                        android:gravity="center"
+                        android:text="1. DISABLE PASSWORD"
+                        android:textColor="@color/vxx_danger"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/btn_dev_change_pin"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_neon_button"
+                        android:gravity="center"
+                        android:text="2. CHANGE PASSWORD (NO OLD PIN)"
+                        android:textColor="@color/vxx_accent_on"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/btn_dev_reset_security"
+                        style="@style/VxxTerminalText"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_outlined_neon"
+                        android:gravity="center"
+                        android:text="3. RESET SECURITY SETTINGS"
+                        android:textColor="@color/vxx_accent_ink"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

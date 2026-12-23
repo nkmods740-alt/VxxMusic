@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Discover launchable user applications without overbroad package access -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <!-- App Lock foreground detection (user grants in Special App Access > Usage Access) -->
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- Optional overlay support for reliable lock screen presentation on Android 10+ -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <!-- Lightweight foreground service keeping App Lock active when enabled by user -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <!-- Status notification permission for Android 13+ -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Tactile feedback for custom keyboard & lock PIN pad -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Restart App Lock monitor automatically after reboot if enabled -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Fingerprint / Biometric unlock option -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <!-- Optional owner-authorized Alert Intruder Selfie capture (only requested if owner enables it) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.front"
+        android:required="false" />
+
+    <!-- Android 7–9 only: save intruder photos to Pictures/VxxLock (Android 10+ uses MediaStore with zero permission) -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:name=".VxxLockApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VxxLock">
+
+        <!-- Splash target activity (launched via active activity-alias) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:noHistory="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.VxxLock.Splash" />
+
+        <!-- Default Launcher Alias: VxxLock -->
+        <activity-alias
+            android:name=".IconDefaultAlias"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:targetActivity=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Stealth Launcher Alias: Calculator -->
+        <activity-alias
+            android:name=".IconCalcAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@drawable/ic_alias_calc"
+            android:label="@string/alias_calc"
+            android:roundIcon="@drawable/ic_alias_calc"
+            android:targetActivity=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Alternate Launcher Alias: Cyber Terminal -->
+        <activity-alias
+            android:name=".IconTerminalAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@drawable/ic_alias_terminal"
+            android:label="@string/alias_terminal"
+            android:roundIcon="@drawable/ic_alias_terminal"
+            android:targetActivity=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Stealth Launcher Alias: Notes -->
+        <activity-alias
+            android:name=".IconNotesAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@drawable/ic_alias_notes"
+            android:label="@string/alias_notes"
+            android:roundIcon="@drawable/ic_alias_notes"
+            android:targetActivity=".SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustNothing" />
+
+        <activity
+            android:name=".LockScreenActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:showOnLockScreen="true"
+            android:taskAffinity="com.VxxLock.lockscreen"
+            android:theme="@style/Theme.VxxLock.LockScreen" />
+
+        <activity
+            android:name=".AboutMeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".HiddenDevActivity"
+            android:excludeFromRecents="true"
+            android:exported="false" />
+
+        <activity
+            android:name=".AlertToggleAuthActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@style/Theme.VxxLock.DialogScreen" />
+
+        <activity
+            android:name=".SecurityLogsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".SetupWizardActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".service.AppLockMonitorService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-enabled app locker monitor checking foreground app usage stats when screen is active" />
+        </service>
+
+        <!-- Quick Settings Tile for Alert Mode -->
+        <service
+            android:name=".service.AlertTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_alert_shield"
+            android:label="@string/qs_tile_alert"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".service.BootCompletedReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

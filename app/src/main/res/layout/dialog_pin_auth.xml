@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_terminal_box"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/dialog_pin_title"
+        style="@style/VxxHeadingText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PIN AUTHENTICATION"
+        android:textColor="@color/vxx_accent_ink"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/dialog_pin_subtitle"
+        style="@style/VxxTerminalText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Enter your 4–8 digit PIN to proceed."
+        android:textColor="@color/vxx_text_secondary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/dialog_pin_input"
+        style="@style/VxxTerminalText"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_cyber_card"
+        android:gravity="center"
+        android:hint="••••"
+        android:importantForAutofill="no"
+        android:inputType="numberPassword"
+        android:letterSpacing="0.3"
+        android:maxLength="8"
+        android:textColor="@color/vxx_accent_ink"
+        android:textColorHint="@color/vxx_text_secondary"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/dialog_pin_error"
+        style="@style/VxxTerminalText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:minHeight="18dp"
+        android:textColor="@color/vxx_danger"
+        android:textSize="11.5sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btn_pin_cancel"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_outlined_neon"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:text="CANCEL"
+            android:textColor="@color/vxx_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_pin_confirm"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_neon_button"
+            android:gravity="center"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="VERIFY"
+            android:textColor="@color/vxx_accent_on"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</LinearLayout>

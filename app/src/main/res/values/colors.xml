@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vxx_bg">#FFFFFF</color>
+    <color name="vxx_surface">#F2F8F2</color>
+    <color name="vxx_surface_elevated">#E6F4E6</color>
+    <color name="vxx_border">#B8E6B8</color>
+    <color name="vxx_accent">#85FF85</color>
+    <color name="vxx_accent_ink">#0F7A0F</color>
+    <color name="vxx_accent_on">#092109</color>
+    <color name="vxx_accent_soft">#2E85FF85</color>
+    <color name="vxx_text_primary">#0B1A0B</color>
+    <color name="vxx_text_secondary">#3E5C3E</color>
+    <color name="vxx_terminal_bg">#F5FBF5</color>
+    <color name="vxx_nav_bg">#FFFFFF</color>
+    <color name="vxx_key_bg">#E8F3E8</color>
+    <color name="vxx_key_fn_bg">#D4ECD4</color>
+    <color name="vxx_key_pressed">#85FF85</color>
+    <color name="vxx_danger">#D32F2F</color>
+    <color name="vxx_danger_soft">#22D32F2F</color>
+    <color name="vxx_warning">#B26A00</color>
+    <color name="vxx_matrix_digit">#28188A18</color>
+    <color name="vxx_matrix_head">#52188A18</color>
+</resources>

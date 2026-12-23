@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lock_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vxx_bg">
+
+    <com.example.ui.views.MatrixRainView
+        android:id="@+id/lock_matrix_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- STAGE 1: Full-screen Alert Lockdown (shown first when Alert Mode is ON, hides password input) -->
+    <LinearLayout
+        android:id="@+id/lock_alert_lockdown_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="26dp"
+        android:paddingEnd="26dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/lock_alert_shield_icon"
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:contentDescription="Alert Mode Lockdown"
+            android:src="@drawable/ic_warning_alert" />
+
+        <TextView
+            style="@style/VxxHeadingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="ACCESS RESTRICTED"
+            android:textColor="@color/vxx_danger"
+            android:textSize="24sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_danger_button"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                style="@style/VxxTerminalText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="ALERT MODE ACTIVE"
+                android:textColor="@color/vxx_danger"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/VxxTerminalText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:text="Mobile is currently locked and cannot grant access to anyone.\nOnly the device owner can access this app.\nIf you are the owner, please verify."
+                android:textColor="@color/vxx_text_primary"
+                android:textSize="12.5sp" />
+
+            <TextView
+                android:id="@+id/lock_alert_target_label"
+                style="@style/VxxTerminalText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textColor="@color/vxx_text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/btn_alert_verify_owner"
+            style="@style/VxxTerminalText"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_neon_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="VERIFY AS OWNER"
+            android:textColor="@color/vxx_accent_on"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btn_alert_exit_home"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="EXIT TO HOME"
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="11.5sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- STAGE 2: PIN Verification Screen (shown normally or after tapping VERIFY AS OWNER) -->
+    <LinearLayout
+        android:id="@+id/lock_pin_stage_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="32dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <!-- Alert Mode Banner (visible when Alert is ON & owner clicked Verify) -->
+        <LinearLayout
+            android:id="@+id/lock_alert_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_danger_button"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:contentDescription="Alert Active"
+                android:src="@drawable/ic_warning_alert" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/VxxTerminalText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="OWNER VERIFICATION // ALERT ACTIVE"
+                    android:textColor="@color/vxx_danger"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/lock_alert_hint_text"
+                    style="@style/VxxTerminalText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="0007 password hai — isko enter karo"
+                    android:textColor="@color/vxx_text_primary"
+                    android:textSize="11.5sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Protected App Icon & Label -->
+        <ImageView
+            android:id="@+id/lock_app_icon"
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:layout_marginTop="10dp"
+            android:contentDescription="Protected Application"
+            android:src="@drawable/vxxlock_icon_fg_1798028628713" />
+
+        <TextView
+            android:id="@+id/lock_app_name"
+            style="@style/VxxHeadingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="VxxLock Security"
+            android:textColor="@color/vxx_accent_ink"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/lock_subtitle"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="> ENTER OWNER PIN TO UNLOCK"
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="11.5sp" />
+
+        <!-- PIN Input Dots Indicator -->
+        <TextView
+            android:id="@+id/lock_pin_display"
+            style="@style/VxxTerminalText"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_terminal_box"
+            android:gravity="center"
+            android:letterSpacing="0.35"
+            android:text="_ _ _ _"
+            android:textColor="@color/vxx_accent_ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/lock_status_message"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:minHeight="20dp"
+            android:text=""
+            android:textColor="@color/vxx_danger"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Numeric Keypad Container (populated dynamically in LockScreenActivity) -->
+        <LinearLayout
+            android:id="@+id/lock_keypad_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/btn_lock_exit_home"
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="EXIT TO HOME"
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="11.5sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VxxLock</string>
+    <string name="alias_calc">SysCalc</string>
+    <string name="alias_terminal">VxShell</string>
+    <string name="alias_notes">SecNotes</string>
+
+    <string name="dev_name">NawabKingMods</string>
+    <string name="app_version">1.0.0</string>
+    <string name="dev_youtube">@NawabKingMods</string>
+    <string name="dev_telegram">NawabKingMods</string>
+    <string name="dev_youtube_url">https://www.youtube.com/@NawabKingMods</string>
+    <string name="dev_telegram_url">https://t.me/NawabKingMods</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="qs_tile_alert">VxxLock Alert</string>
+    <string name="notif_channel_monitor_name">App Lock Monitor</string>
+    <string name="notif_channel_monitor_desc">Keeps VxxLock active while protecting selected apps</string>
+    <string name="notif_monitor_title">VxxLock Protection Active</string>
+    <string name="notif_monitor_text">Guarding %1$d apps · Alert: %2$s</string>
+
+    <string name="splash_credit">DEV // NawabKingMods</string>
+    <string name="splash_skip_hint">TAP TO ENTER</string>
+
+    <string name="terminal_prompt">root@vxxlock:~# </string>
+    <string name="terminal_hint">Enter command (e.g. #Help)</string>
+    <string name="alert_active">ALERT: ON</string>
+    <string name="alert_inactive">ALERT: OFF</string>
+
+    <string name="apps_search_hint">Search installed apps...</string>
+    <string name="apps_select_all">Select All</string>
+    <string name="apps_clear_sel">Clear</string>
+    <string name="apps_lock_sel">Lock</string>
+    <string name="apps_unlock_sel">Unlock</string>
+    <string name="apps_empty">No matching applications found.</string>
+    <string name="apps_loading">Scanning installed packages...</string>
+
+    <string name="perm_banner_title">Permissions Needed for Auto App Lock</string>
+    <string name="perm_usage">Usage Access</string>
+    <string name="perm_overlay">Overlay Access</string>
+    <string name="perm_notify">Notifications</string>
+
+    <string name="privacy_policy_body">VxxLock Privacy Policy (v1.0.0)\n\nDeveloper: NawabKingMods\n\n1. Zero Cloud Collection\nVxxLock runs completely offline on your device. No personal data, PIN codes, photos, installed app lists, or terminal commands are uploaded to any server.\n\n2. Cryptographic PIN Storage\nYour PIN is never saved as plain text. It is transformed with a unique random salt and PBKDF2-HMAC-SHA256 before being stored in private app storage.\n\n3. Permissions Explained\n• Usage Access (PACKAGE_USAGE_STATS): Detects when a protected app moves to the foreground so VxxLock can show your security screen.\n• Display Over Other Apps (SYSTEM_ALERT_WINDOW): Improves lock screen presentation reliability on Android 10 and newer.\n• Camera (CAMERA — Optional): Only requested if you enable Intruder Selfie in Setup Wizard, Settings, or Security Logs. When enabled, photos captured on wrong password or Alert decoy code (0007) are saved locally in Security Logs and your Gallery album (Pictures/VxxLock) — never uploaded. On Android 7–9 only, WRITE_EXTERNAL_STORAGE is requested to save to Pictures/VxxLock; Android 10+ needs no storage permission. Android 12+ always shows the system camera indicator dot while active.\n• Notifications (POST_NOTIFICATIONS): Displays the minimal status notification required by Android for the battery-friendly monitor service.\n• Package Discovery (&lt;queries&gt;): Lists launchable user apps on your device so you can pick which apps to lock.\n• Vibrate: Provides tactile feedback on the custom terminal keyboard and lock keypad.\n\n4. Data Control\nCloud backups are disabled (allowBackup=false). You can clear all settings, photos, logs, command history, and locked apps at any time inside Settings → Reset Settings.\n\n5. System Restrictions\nVxxLock respects Android platform security rules, never locks core system apps, and does not claim to toggle Wi-Fi, mobile data, or airplane mode.</string>
+</resources>

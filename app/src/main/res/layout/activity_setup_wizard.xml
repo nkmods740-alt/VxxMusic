@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wizard_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vxx_bg">
+
+    <com.example.ui.views.MatrixRainView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            style="@style/VxxHeadingText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VxxLock SETUP WIZARD"
+            android:textColor="@color/vxx_accent_ink"
+            android:textSize="22sp" />
+
+        <TextView
+            style="@style/VxxTerminalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Configure your protection steps for Android 7–17."
+            android:textColor="@color/vxx_text_secondary"
+            android:textSize="11.5sp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/wizard_steps_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/btn_wizard_finish"
+            style="@style/VxxTerminalText"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_neon_button"
+            android:gravity="center"
+            android:text="ENTER VxxLock TERMINAL"
+            android:textColor="@color/vxx_accent_on"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</FrameLayout>
